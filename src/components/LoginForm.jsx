@@ -7,7 +7,7 @@ const LoginForm = ({ onLogin }) => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if (usuario === 'admin' && password === '1234') {
+    if (usuario === 'admin' && password === '12345') {
       setError('');
       onLogin();
     } else {
